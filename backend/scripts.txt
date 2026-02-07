@@ -1,0 +1,5 @@
+1. cd Conversion Application/backend
+2. .venv\Scripts\activate
+3. pip install fastapi uvicorn lark
+4. pip install graphviz
+5. pip install pytest

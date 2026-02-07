@@ -1,0 +1,52 @@
+# =====================
+# OS / Editor
+# =====================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =====================
+# Environment / Secrets
+# =====================
+.env
+.env.*
+!.env.example
+*.local
+
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# =====================
+# Virtual Environments
+# =====================
+.venv/
+venv/
+env/
+
+# =====================
+# Testing / Linting
+# =====================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
+
+# =====================
+# FastAPI / Uvicorn
+# =====================
+uvicorn.log
+gunicorn.log
